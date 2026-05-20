@@ -1,0 +1,25 @@
+def main():
+    raw_input = input("Введіть число: ")
+
+    try:
+        val_int = int(raw_input)
+        val_float = float(raw_input)
+        val_bool = bool(val_int)
+        
+        print(f"int: {val_int}, type: {type(val_int)}")
+        print(f"float: {val_float}, type: {type(val_float)}")
+        print(f"bool: {val_bool}, type: {type(val_bool)}")
+        print(f"Чи є цілим числом? {isinstance(val_int, int)}")
+    except ValueError:
+        print("Помилка: введене значення не є числом.")
+
+    name = input("Введіть ім'я: ")
+    age = input("Введіть вік: ")
+    
+    print(f"Користувач: {name:>10} | Вік: {age:0>3}")
+
+    my_range = list(range(5))
+    print(f"Список з range: {my_range}, довжина: {len(my_range)}, id: {id(my_range)}")
+
+if __name__ == "__main__":
+    main()
